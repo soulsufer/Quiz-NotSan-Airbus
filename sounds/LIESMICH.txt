@@ -1,0 +1,12 @@
+Sounds
+
+Eingebunden (verschlüsselt mit dem Login-Passwort, nur nach Anmeldung abspielbar):
+intro.enc       Startseite
+eingeloggt.enc  Antwort eingeloggt (läuft bis zur Auflösung)
+richtig.enc     Richtige Antwort
+falsch.enc      Falsche Antwort
+joker.enc       50:50-Joker
+publikum.enc    Publikumsjoker (stoppt beim Schließen)
+
+Ohne Datei erzeugt das Quiz einen leisen eigenen Sound (z. B. Countdown-Tick, Endstand).
+Zusätzlich möglich als unverschlüsselte MP3: frage.mp3 (Hintergrund während der Frage), endstand.mp3, tick.mp3.
